@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pay Bill - Vels Network</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Vels Network</div>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html" class="btn">Back</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bill-section">
+    <h2>Pay Your Broadband Bill</h2>
+    <form class="bill-form">
+      <label for="account">Account Number</label>
+      <input type="text" id="account" placeholder="Enter your account number" required>
+
+      <label for="amount">Amount (₹)</label>
+      <input type="number" id="amount" placeholder="Enter amount" required>
+
+      <label for="method">Payment Method</label>
+      <select id="method">
+        <option value="upi">UPI</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="netbanking">Net Banking</option>
+      </select>
+
+      <button type="submit" class="btn">Proceed to Pay</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Vels Network | Secure Payment Gateway</p>
+  </footer>
+</body>
+</html>
